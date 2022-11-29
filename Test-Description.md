@@ -5,13 +5,14 @@ The input of the app will be a series of commands to move the robot on the plate
 
 The second input line will be a string containing multiple commands as described below:
 
-    L: Turn the robot left
+    _L: Turn the robot left_
 
-    R: Turn the robot right
+    _R: Turn the robot right_
 
-    F: Move forward on it's facing direction
+    _F: Move forward on it's facing direction_
 
-Sample command string: LFLRFLFF
+
+    _Sample command string: LFLRFLFF_
 
 The robot will always start at X: 1, Y: 1 facing NORTH. If the robot reaches the limits of the plateau the command must be ignored.
 
@@ -19,16 +20,16 @@ Your goal is to navigate the robot and print the final position.
 
 Example:
 
-Input:
+**Input**:
 
-    5x5
+    _5x5_
 
-    FFRFLFLF
+    _FFRFLFLF_
 
 
-Result:
+**Result**:
 
-    1,4,West
+    _1,4,West_
 
 * There is no limit for the Plateau size
 
@@ -38,7 +39,6 @@ Result:
 
 # Guideliness
 
-***
 * Create a public GitHub repo with your test source files and send a link back to us
 
 * Use any language you want
