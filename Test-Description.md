@@ -28,7 +28,7 @@ Input:
 
 Result:
 
-`1,4,West`
+    1,4,West
 
 * There is no limit for the Plateau size
 
