@@ -1,7 +1,3 @@
-Welcome to the MarsRobotAPI wiki!
-
-# Test Description
-
 ***
 
 You need to develop a robot that will navigate on Mars terrain.
