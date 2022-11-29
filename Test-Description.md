@@ -5,11 +5,11 @@ The input of the app will be a series of commands to move the robot on the plate
 
 The second input line will be a string containing multiple commands as described below:
 
-`L: Turn the robot left
+``L: Turn the robot left
 
 R: Turn the robot right
 
-F: Move forward on it's facing direction`
+F: Move forward on it's facing direction``
 
 Sample command string: LFLRFLFF
 
