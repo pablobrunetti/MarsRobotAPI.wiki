@@ -11,7 +11,9 @@ The input of the app will be a series of commands to move the robot on the plate
 The second input line will be a string containing multiple commands as described below:
 
 `L: Turn the robot left
+
 R: Turn the robot right
+
 F: Move forward on it's facing direction`
 
 Sample command string: LFLRFLFF
@@ -24,4 +26,28 @@ Example:
 
 Input:
 
-``
+`5x5
+
+FFRFLFLF
+`
+
+Result:
+
+`1,4,West`
+
+* There is no limit for the Plateau size
+
+* Inputs will always be valid, so there is no need to validate them
+
+* There is no 0,0 position
+
+# Guideliness
+
+***
+* Create a public GitHub repo with your test source files and send a link back to us
+
+* Use any language you want
+
+* Try not to spend more than 3 days on it
+
+* Use of TDD is encouraged
