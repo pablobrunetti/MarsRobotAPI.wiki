@@ -5,14 +5,14 @@ The input of the app will be a series of commands to move the robot on the plate
 
 The second input line will be a string containing multiple commands as described below:
 
-    _L: Turn the robot left_
+    L: Turn the robot left
 
-    _R: Turn the robot right_
+    R: Turn the robot right
 
-    _F: Move forward on it's facing direction_
+    F: Move forward on it's facing direction
 
 
-    _Sample command string: LFLRFLFF_
+    Sample command string: LFLRFLFF
 
 The robot will always start at X: 1, Y: 1 facing NORTH. If the robot reaches the limits of the plateau the command must be ignored.
 
@@ -22,14 +22,14 @@ Example:
 
 **Input**:
 
-    _5x5_
+    5x5
 
-    _FFRFLFLF_
+    FFRFLFLF
 
 
 **Result**:
 
-    _1,4,West_
+    1,4,West
 
 * There is no limit for the Plateau size
 
